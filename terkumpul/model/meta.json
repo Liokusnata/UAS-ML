@@ -1,1 +1,0 @@
-{"fitur": ["ph", "Hardness", "Solids", "Chloramines", "Sulfate", "Conductivity", "Organic_carbon", "Trihalomethanes", "Turbidity"], "delta": 0.1, "model": "Random Forest", "importance": {"Sulfate": 0.0875, "ph": 0.082, "Hardness": 0.0424, "Solids": 0.0362, "Chloramines": 0.0343, "Trihalomethanes": -0.0028, "Organic_carbon": -0.0041, "Conductivity": -0.0106, "Turbidity": -0.0113}}
