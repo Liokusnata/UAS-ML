@@ -1,0 +1,2 @@
+sample_code,data_type,location,ph,Hardness,Solids,Chloramines,Sulfate,Conductivity,Organic_carbon,Trihalomethanes,Turbidity,model_score_good,review_status,notes
+SINTETIS-001,SYNTHETIC,"SINTETIS - uji coba aplikasi",7.0,190.0,20000.0,7.0,330.0,420.0,14.0,66.0,4.0,0.31,pending,"Data sintetis; bukan pengukuran lapangan atau bukti keamanan air."

@@ -1,0 +1,15 @@
+flowchart LR
+    Browser[Browser] --> App[Streamlit app.py]
+    App --> Service[water_service.py]
+    Service --> DB[(SQLite)]
+    App --> Model[model.joblib + meta.json]
+    subgraph Entities
+        Users[users]
+        Samples[samples]
+        Measurements[measurements]
+        Assessments[assessments]
+        Users -->|1 to many| Samples
+        Samples -->|1 to many| Measurements
+        Samples -->|1 to 0..1| Assessments
+        Users -->|analyst review| Samples
+    end

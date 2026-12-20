@@ -1,0 +1,18 @@
+test_analyst_can_review_and_locks_sample_from_edits (test_water_service.WaterServiceTests.test_analyst_can_review_and_locks_sample_from_edits) ... ok
+test_analyst_cannot_submit_citizen_sample (test_water_service.WaterServiceTests.test_analyst_cannot_submit_citizen_sample) ... ok
+test_citizen_cannot_review_a_sample (test_water_service.WaterServiceTests.test_citizen_cannot_review_a_sample) ... ok
+test_citizen_registration_cannot_create_analyst_role (test_water_service.WaterServiceTests.test_citizen_registration_cannot_create_analyst_role) ... ok
+test_delete_removes_pending_sample_and_related_records (test_water_service.WaterServiceTests.test_delete_removes_pending_sample_and_related_records) ... ok
+test_insufficient_or_uncertain_scores_do_not_decide (test_water_service.WaterServiceTests.test_insufficient_or_uncertain_scores_do_not_decide) ... ok
+test_invalid_location_and_assessment_score_are_rejected (test_water_service.WaterServiceTests.test_invalid_location_and_assessment_score_are_rejected) ... ok
+test_invalid_measurement_inputs_are_rejected (test_water_service.WaterServiceTests.test_invalid_measurement_inputs_are_rejected) ... ok
+test_password_authentication_and_hash_storage (test_water_service.WaterServiceTests.test_password_authentication_and_hash_storage) ... ok
+test_requested_retest_can_be_updated_and_returns_to_queue (test_water_service.WaterServiceTests.test_requested_retest_can_be_updated_and_returns_to_queue) ... ok
+test_retest_requires_reason (test_water_service.WaterServiceTests.test_retest_requires_reason) ... ok
+test_samples_are_visible_only_to_owner_and_analyst (test_water_service.WaterServiceTests.test_samples_are_visible_only_to_owner_and_analyst) ... ok
+test_update_changes_sample_and_measurements (test_water_service.WaterServiceTests.test_update_changes_sample_and_measurements) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 10.735s
+
+OK
